@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/banner.png" width="100%" alt="AI agents and voice in Portuguese. Founder of LoopScale, software engineer for 18+ years. getloopscale.com"></p>
+
 <div align="center">
 
 # Paulo Henrique Vieira
